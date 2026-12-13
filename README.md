@@ -2,20 +2,9 @@
 
 A small UNIX shell in C, written as a two-person project at 42. It reads a command line, expands variables, builds a list of commands and runs them with pipes, redirections and built-ins.
 
-## Who did what
+## Team
 
-I wrote the front half of the shell: lexer, variable expansion and parser. My teammate [Aytirix](https://github.com/Aytirix) wrote the execution. Built-ins were shared.
-
-| Part | Author |
-| --- | --- |
-| Lexer, quote handling, `$VAR` and `$?` expansion | Me |
-| Parser | Me |
-| Executor: processes, pipes, redirections, heredoc | Aytirix |
-| `env`, Ctrl-C and Ctrl-\ handling at the prompt | Me |
-| `export` | Both: I wrote the sorted listing, Aytirix the assignment |
-| `echo`, `pwd`, `unset` | Both: my first version, finished by Aytirix |
-| `cd`, `exit` | Aytirix |
-| Environment list | Both |
+Built with [Aytirix](https://github.com/Aytirix). I worked mainly on the lexer, variable expansion and parser, Aytirix on the execution, and we shared the built-ins.
 
 ## Build
 
